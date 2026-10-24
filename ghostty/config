@@ -6,6 +6,8 @@ font-feature = ss02, ss06, ss07
 # Appearance
 bold-is-bright = true
 cursor-style = block
+background-opacity = 0.9
+background-blur = macos-glass-clear
 
 # Window
 macos-icon = xray
@@ -16,6 +18,8 @@ mouse-scroll-multiplier = 0.25
 window-padding-x = 5
 window-padding-y = 5
 title = " "
+window-decoration = false
+fullscreen = non-native
 
 # Palette
 palette = 0=#45475a
