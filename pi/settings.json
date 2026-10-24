@@ -1,8 +1,8 @@
 {
-  "lastChangelogVersion": "1.0.0",
+  "lastChangelogVersion": "1.4.0",
   "theme": "catppuccin-black",
   "defaultProvider": "forra",
-  "defaultModel": "azure-kimi-k3",
+  "defaultModel": "azure-glm-5.3-flash",
   "defaultThinkingLevel": "high",
   "quietStartup": true,
   "showHardwareCursor": false,

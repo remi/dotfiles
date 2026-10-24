@@ -195,6 +195,60 @@
             "cacheRead": 0.03,
             "cacheWrite": 0
           }
+        },
+        {
+          "id": "azure-grok-4.7",
+          "name": "Grok 4.7 (Azure)",
+          "reasoning": true,
+          "thinkingLevelMap": {
+            "low": "low",
+            "medium": "medium",
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "input": ["text", "image"],
+          "contextWindow": 500000,
+          "maxTokens": 500000,
+          "compat": {
+            "maxTokensField": "max_tokens"
+          },
+          "cost": {
+            "input": 2,
+            "output": 6,
+            "cacheRead": 0.5,
+            "cacheWrite": 0,
+            "tiers": [
+              {
+                "inputTokensAbove": 200000,
+                "input": 4,
+                "output": 12,
+                "cacheRead": 1,
+                "cacheWrite": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "omlx": {
+      "baseUrl": "http://127.0.0.1:8000/v1",
+      "api": "openai-completions",
+      "apiKey": "$OMLX_API_KEY",
+      "authHeader": true,
+      "models": [
+        {
+          "id": "Qwen3.8-27B-oQ4e-mtp",
+          "name": "Qwen3.8-27B-oQ4e-mtp",
+          "reasoning": false,
+          "input": ["text", "image"],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 262144,
+          "maxTokens": 32768
         }
       ]
     }
