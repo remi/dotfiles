@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.6.0",
   "theme": "catppuccin-black",
   "defaultProvider": "forra",
   "defaultModel": "azure-glm-5.3-flash",
@@ -9,7 +9,9 @@
   "hideThinkingBlock": false,
   "editorPaddingX": 1,
   "packages": [
-    "npm:pi-cost",
     "npm:pi-footer"
-  ]
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-footer\",\"scope\":\"user\"}": "0.5.1"
+  }
 }
