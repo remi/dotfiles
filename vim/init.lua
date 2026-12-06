@@ -116,7 +116,7 @@ vim.api.nvim_create_autocmd("VimEnter", {
     require("mason").setup()
     require("mason-lspconfig").setup({ ensure_installed = { "elixirls", "lua_ls", "solargraph", "ts_ls" }, automatic_enable = false })
     vim.lsp.config.elixirls = { cmd = { vim.fn.stdpath("data") .. "/mason/packages/elixir-ls/language_server.sh" } }
-    vim.lsp.config.lua_ls = { settings = { Lua = { diagnostics = { globals = { "vim", "require" } } } } }
+    vim.lsp.config.lua_ls = { settings = { Lua = { diagnostics = { globals = { "vim", "require", "rex" } } } } }
     vim.lsp.config.solargraph = {}
     vim.lsp.config.ts_ls = {}
     vim.lsp.enable("elixirls")
