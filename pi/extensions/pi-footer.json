@@ -85,38 +85,6 @@
         }
       },
       {
-        "id": "git-branch-muq2nzeq-sfhjgt",
-        "type": "git-branch",
-        "enabled": false,
-        "options": {
-          "raw": false,
-          "hideWhenEmpty": false,
-          "icon": "",
-          "text": "",
-          "fg": "magenta",
-          "bg": "default",
-          "bold": false,
-          "gitBranchDisplayStyle": "default",
-          "surroundLeft": "",
-          "surroundRight": ""
-        }
-      },
-      {
-        "id": "git-diff-muq2nzeq-wos5ve",
-        "type": "git-diff",
-        "enabled": false,
-        "options": {
-          "raw": false,
-          "hideWhenEmpty": false,
-          "icon": "",
-          "text": "",
-          "fg": "yellow",
-          "bg": "default",
-          "bold": false,
-          "gitDiffMode": "compact"
-        }
-      },
-      {
         "id": "cost-muq2nzeq-1f9q6a",
         "type": "cost",
         "enabled": true,
@@ -141,11 +109,43 @@
           "bg": "default",
           "bold": false
         }
+      },
+      {
+        "id": "git-branch-muq2nzeq-sfhjgt",
+        "type": "git-branch",
+        "enabled": true,
+        "options": {
+          "raw": false,
+          "hideWhenEmpty": false,
+          "icon": "",
+          "text": "",
+          "fg": "brightBlack",
+          "bg": "default",
+          "bold": false,
+          "gitBranchDisplayStyle": "default",
+          "surroundLeft": "",
+          "surroundRight": ""
+        }
+      },
+      {
+        "id": "git-diff-muq2nzeq-wos5ve",
+        "type": "git-diff",
+        "enabled": true,
+        "options": {
+          "raw": true,
+          "hideWhenEmpty": true,
+          "icon": "",
+          "text": "",
+          "fg": "brightBlack",
+          "bg": "default",
+          "bold": false,
+          "gitDiffMode": "plain"
+        }
       }
     ]
   ],
   "separator": "pipe",
-  "separatorFg": "black",
+  "separatorFg": "brightBlack",
   "separatorBg": "default",
   "iconMode": "nerd",
   "minimalist": false,

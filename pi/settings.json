@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.6.0",
+  "lastChangelogVersion": "1.8.0",
   "theme": "catppuccin-black",
   "defaultProvider": "forra",
   "defaultModel": "azure-glm-5.3-flash",
