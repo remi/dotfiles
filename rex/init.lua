@@ -12,19 +12,16 @@ rex.action({
       error(err, 0)
     end
 
-    local view = rex.session.view({})
-    local found
-    for i, win in ipairs((view and view.windows) or {}) do
-      if (win.window_id or win.id) == w.window_id then
-        found = i
-        break
+    if ctx.origin ~= "cli" then
+      local view = rex.session.view({})
+      if view ~= nil then
+        pcall(rex.client.queue, "session.select", {
+          session_id = view.session_id,
+          window_id = w.window_id,
+        })
       end
     end
 
-    if found and ctx.origin ~= "cli" then
-      rex.client.queue("client.tab.goto", { index = found })
-    end
-
-    return { new = w, found_index = found, view = view }
+    return { new = w }
   end,
 })
